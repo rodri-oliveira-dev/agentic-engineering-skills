@@ -1,0 +1,3 @@
+[submodule "cloudflare-security-audit"]
+	path = integrations/cloudflare-security-audit
+	url = https://github.com/cloudflare/security-audit-skill.git
