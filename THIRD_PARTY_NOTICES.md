@@ -2,6 +2,8 @@
 
 This repository is distributed under the [MIT License](LICENSE). No third-party source code or generated platform distribution is vendored in the canonical skill catalog.
 
+The optional [Cloudflare Security Audit integration](docs/cloudflare-security-audit.md) references the upstream MIT-licensed repository as a Git submodule pinned to `ff8913ca900023b4b50b7d0db54fb9c321d7d29f` (copyright Cloudflare, Inc.). It is not part of the canonical catalog or packaged marketplace output. The explicit installer copies the upstream LICENSE together with the skill.
+
 The development and validation environment uses the following separately distributed components:
 
 | Component | Purpose | License | Distribution in this repository |

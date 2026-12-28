@@ -32,6 +32,8 @@ npx skills add rodri-oliveira-dev/agentic-engineering-skills --all
 
 This route requires Node.js with `npx`, not Python. For explicit agent selection, marketplace installation, updates, removal, standalone copies, and verified status, use the [installation and distribution guide](docs/distribution.md).
 
+The optional [Cloudflare Security Audit integration](docs/cloudflare-security-audit.md) is pinned separately and requires explicit installation; it is not included in the ten-skill marketplace package.
+
 ## Supported agents and distribution methods
 
 | Method | What is available | Verified status |

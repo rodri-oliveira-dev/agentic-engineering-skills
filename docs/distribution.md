@@ -4,6 +4,8 @@ This guide is for users of the public `rodri-oliveira-dev/agentic-engineering-sk
 
 The repository's only editable skill source is `.agents/skills/`. Marketplace packages under `plugins/` are deterministic generated artifacts containing the same files. The plugin install identifier is `agentic-engineering@agentic-engineering-skills` on every supported marketplace.
 
+For the separately pinned, opt-in external Cloudflare skill, see [Cloudflare Security Audit](cloudflare-security-audit.md). It is excluded from the first-party distribution.
+
 ## Universal Agent Skills installation
 
 The `skills` CLI requires Node.js with `npx`. Its current documentation does not declare a minimum Node.js version, so use a maintained Node.js release and check the installed CLI before relying on optional flags:
